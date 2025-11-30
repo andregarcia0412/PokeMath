@@ -1,0 +1,116 @@
+[gd_scene load_steps=5 format=3 uid="uid://ceexw08hl2mfc"]
+
+[ext_resource type="Script" uid="uid://cixa67pp4wqhg" path="res://scenes/start_screen.gd" id="1_dnet4"]
+[ext_resource type="Texture2D" uid="uid://b2ks3ae55nj3t" path="res://sprites/background_alalala.png" id="2_dnet4"]
+[ext_resource type="FontFile" uid="uid://cflvqrhvb6eay" path="res://fonts/Pokemon Hollow.ttf" id="3_a64wf"]
+[ext_resource type="FontFile" uid="uid://blw2gyunk5fvi" path="res://fonts/Pokemon Solid.ttf" id="4_u605q"]
+
+[node name="StartScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dnet4")
+
+[node name="background" type="Sprite2D" parent="."]
+position = Vector2(575.9999, 327.5)
+scale = Vector2(0.7287499, 0.7409503)
+texture = ExtResource("2_dnet4")
+
+[node name="play" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -81.0
+offset_top = 32.0
+offset_right = 86.0
+offset_bottom = 84.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_a64wf")
+theme_override_font_sizes/font_size = 30
+text = "JOGAR"
+
+[node name="play2" type="Button" parent="play"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -82.5
+offset_top = -27.0
+offset_right = 84.5
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_u605q")
+theme_override_font_sizes/font_size = 30
+text = "JOGAR"
+
+[node name="exit" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -81.0
+offset_top = 126.0
+offset_right = 86.0
+offset_bottom = 178.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_a64wf")
+theme_override_font_sizes/font_size = 30
+text = "SAIR"
+
+[node name="exit2" type="Button" parent="exit"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -82.5
+offset_top = -27.0
+offset_right = 84.5
+offset_bottom = 25.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("4_u605q")
+theme_override_font_sizes/font_size = 30
+text = "SAIR
+"
+
+[node name="title" type="Label" parent="."]
+layout_mode = 0
+offset_left = 397.0
+offset_top = 220.0
+offset_right = 753.0
+offset_bottom = 332.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_fonts/font = ExtResource("4_u605q")
+theme_override_font_sizes/font_size = 80
+text = "PokéMaTh"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="title2" type="Label" parent="title"]
+layout_mode = 0
+theme_override_colors/font_color = Color(0, 0, 0.68235296, 1)
+theme_override_fonts/font = ExtResource("3_a64wf")
+theme_override_font_sizes/font_size = 80
+text = "PokéMaTh"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+
+[connection signal="pressed" from="play/play2" to="." method="_on_play_2_pressed"]
+[connection signal="pressed" from="exit/exit2" to="." method="_on_exit_2_pressed"]

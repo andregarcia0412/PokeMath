@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dyt3n5tblvguw"
+path="res://.godot/imported/1-25. Pokémon Gym.mp3-fe774e68b91ad0b8f692245fee9b545c.mp3str"
+
+[deps]
+
+source_file="res://audios/1-25. Pokémon Gym.mp3"
+dest_files=["res://.godot/imported/1-25. Pokémon Gym.mp3-fe774e68b91ad0b8f692245fee9b545c.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

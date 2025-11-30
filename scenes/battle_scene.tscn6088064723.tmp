@@ -1,0 +1,130 @@
+[gd_scene load_steps=10 format=3 uid="uid://c4ao2auu18d1c"]
+
+[ext_resource type="Texture2D" uid="uid://bg8kaoww5vgam" path="res://sprites/Battle Background Layer 01.png" id="1_kinr6"]
+[ext_resource type="Script" uid="uid://dv8277w0fhq8l" path="res://scenes/battle_scene.gd" id="1_pxwbd"]
+[ext_resource type="Texture2D" uid="uid://bd4t81ybf68wc" path="res://sprites/Battle Spot Layer 01.png" id="2_rca61"]
+[ext_resource type="Texture2D" uid="uid://dhcm15rw4dvxv" path="res://sprites/Battle UI Layer 01.png" id="3_rca61"]
+[ext_resource type="Texture2D" uid="uid://sbdbohefh4sx" path="res://sprites/battle_hud (1).png" id="5_1i8jf"]
+[ext_resource type="FontFile" uid="uid://6l4shopwwnmy" path="res://fonts/Pixelify_Sans/static/PixelifySans-Medium.ttf" id="5_pxwbd"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1i8jf"]
+bg_color = Color(0.19607843, 0.8039216, 0.19607843, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_svpld"]
+bg_color = Color(0.19607843, 0.8039216, 0.19607843, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rum4d"]
+bg_color = Color(0.19607843, 0.8039216, 0.19607843, 1)
+
+[node name="Battle_Scene" type="Node2D"]
+script = ExtResource("1_pxwbd")
+
+[node name="Background" type="Sprite2D" parent="."]
+position = Vector2(576, 324)
+scale = Vector2(5.0087, 5.83784)
+texture = ExtResource("1_kinr6")
+
+[node name="Ground" type="Sprite2D" parent="."]
+position = Vector2(576, 232)
+scale = Vector2(5.0087, 4.18018)
+texture = ExtResource("2_rca61")
+
+[node name="HUD" type="Sprite2D" parent="."]
+position = Vector2(576, 232)
+scale = Vector2(5.0087, 4.18018)
+texture = ExtResource("3_rca61")
+
+[node name="Menu" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 464.0
+offset_right = 1152.0
+offset_bottom = 648.0
+
+[node name="TextureRect" type="TextureRect" parent="Menu"]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 184.0
+texture = ExtResource("5_1i8jf")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="Menu"]
+layout_mode = 0
+offset_left = 56.0
+offset_top = 31.0
+offset_right = 645.0
+offset_bottom = 152.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("5_pxwbd")
+theme_override_font_sizes/font_size = 32
+text = "Pedro Ferrari"
+autowrap_mode = 3
+
+[node name="GridContainer" type="GridContainer" parent="Menu"]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -323.0
+offset_top = -62.0
+offset_right = -151.0
+offset_bottom = 54.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_constants/h_separation = 70
+theme_override_constants/v_separation = 10
+columns = 2
+
+[node name="Button" type="Button" parent="Menu/GridContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_pxwbd")
+theme_override_font_sizes/font_size = 36
+text = "10
+"
+
+[node name="Button2" type="Button" parent="Menu/GridContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_pxwbd")
+theme_override_font_sizes/font_size = 36
+text = "20
+"
+
+[node name="Button3" type="Button" parent="Menu/GridContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_pxwbd")
+theme_override_font_sizes/font_size = 36
+text = "30
+"
+
+[node name="Button4" type="Button" parent="Menu/GridContainer"]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("5_pxwbd")
+theme_override_font_sizes/font_size = 36
+text = "40"
+
+[node name="ProgressBarP1" type="ProgressBar" parent="Menu"]
+layout_mode = 0
+offset_left = 771.0
+offset_top = -68.0
+offset_right = 1032.0
+offset_bottom = -54.0
+theme_override_styles/background = SubResource("StyleBoxFlat_1i8jf")
+theme_override_styles/fill = SubResource("StyleBoxFlat_svpld")
+show_percentage = false
+
+[node name="ProgressBarP2" type="ProgressBar" parent="Menu"]
+layout_mode = 0
+offset_left = 170.0
+offset_top = -352.0
+offset_right = 431.0
+offset_bottom = -338.0
+theme_override_styles/background = SubResource("StyleBoxFlat_rum4d")
+theme_override_styles/fill = SubResource("StyleBoxFlat_svpld")
+show_percentage = false
+
+[connection signal="pressed" from="Menu/GridContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Menu/GridContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="Menu/GridContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="Menu/GridContainer/Button4" to="." method="_on_button_4_pressed"]

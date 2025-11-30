@@ -1,0 +1,38 @@
+[gd_scene load_steps=5 format=3 uid="uid://bv11h8tpwrce1"]
+
+[ext_resource type="Script" uid="uid://cgbmrrkoypqpu" path="res://trainer_battle.gd" id="1_qmwuc"]
+[ext_resource type="Texture2D" uid="uid://cmtxnxmawnlgt" path="res://sprites/TelaDialogoBattle.jpg" id="1_qxjt2"]
+[ext_resource type="Texture2D" uid="uid://c2g2j2kpfsn4o" path="res://sprites/trainerleader1.png" id="2_v3uqv"]
+[ext_resource type="FontFile" uid="uid://c65p0bb386yck" path="res://fonts/PublicPixel.otf" id="3_mu1gt"]
+
+[node name="trainer_battle" type="Node"]
+script = ExtResource("1_qmwuc")
+
+[node name="background" type="Sprite2D" parent="."]
+position = Vector2(577.5, 324)
+scale = Vector2(2.1277778, 1.4884793)
+texture = ExtResource("1_qxjt2")
+
+[node name="trainerleader" type="Sprite2D" parent="."]
+position = Vector2(540, 285)
+texture = ExtResource("2_v3uqv")
+
+[node name="talk" type="Label" parent="."]
+anchors_preset = -1
+anchor_top = -0.0185185
+anchor_right = 0.459201
+anchor_bottom = -0.0185185
+offset_left = 75.0
+offset_top = 515.0
+offset_right = 475.0
+offset_bottom = 639.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("3_mu1gt")
+theme_override_font_sizes/font_size = 20
+text = "Olha só, se não é o aprendiz do PROFESSOR...
+
+
+Me disseram que quer ser o mais forte"
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]

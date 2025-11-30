@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=3 uid="uid://2d0nvw54nobl"]
+
+[ext_resource type="Script" uid="uid://dmdg88bci6juu" path="res://dialogue_box.gd" id="1_0nste"]
+[ext_resource type="Texture2D" uid="uid://bcjnj7xkn6y6l" path="res://sprites/NicePng_dialogue-box-png_491514 (1).png" id="1_senjy"]
+[ext_resource type="FontFile" uid="uid://6l4shopwwnmy" path="res://fonts/Pixelify_Sans/static/PixelifySans-Medium.ttf" id="2_n23yb"]
+
+[node name="Dialogue_Box" type="Node2D"]
+script = ExtResource("1_0nste")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(6.1035156e-05, 6.1035156e-05)
+scale = Vector2(0.6006054, 0.46413043)
+texture = ExtResource("1_senjy")
+
+[node name="Label" type="Label" parent="Sprite2D"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -1427.6444
+offset_top = -395.9016
+offset_right = -62.35559
+offset_bottom = -64.09839
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_n23yb")
+theme_override_font_sizes/font_size = 64
+text = "Pedro Ferrari"
+autowrap_mode = 3

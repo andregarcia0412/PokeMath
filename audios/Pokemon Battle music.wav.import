@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dmdevicw3l76d"
+path="res://.godot/imported/Pokemon Battle music.wav-b0cb577ed81e1b6310242f11cb0e1c8f.sample"
+
+[deps]
+
+source_file="res://audios/Pokemon Battle music.wav"
+dest_files=["res://.godot/imported/Pokemon Battle music.wav-b0cb577ed81e1b6310242f11cb0e1c8f.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2
