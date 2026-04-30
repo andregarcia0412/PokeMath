@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://c4ao2auu18d1c"]
+[gd_scene format=3 uid="uid://c4ao2auu18d1c"]
 
 [ext_resource type="Texture2D" uid="uid://bg8kaoww5vgam" path="res://sprites/Battle Background Layer 01.png" id="1_kinr6"]
 [ext_resource type="Script" uid="uid://dv8277w0fhq8l" path="res://scenes/battle_scene.gd" id="1_pxwbd"]
@@ -16,32 +16,32 @@ bg_color = Color(0.19607843, 0.8039216, 0.19607843, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rum4d"]
 
-[node name="Battle_Scene" type="Node2D"]
+[node name="Battle_Scene" type="Node2D" unique_id=679537342]
 script = ExtResource("1_pxwbd")
 
-[node name="Background" type="Sprite2D" parent="."]
+[node name="Background" type="Sprite2D" parent="." unique_id=1640826919]
 position = Vector2(576, 324)
 scale = Vector2(5.0087, 5.83784)
 texture = ExtResource("1_kinr6")
 
-[node name="Ground" type="Sprite2D" parent="."]
+[node name="Ground" type="Sprite2D" parent="." unique_id=508894586]
 position = Vector2(576, 232)
 scale = Vector2(5.0087, 4.18018)
 texture = ExtResource("2_rca61")
 
-[node name="HUD" type="Sprite2D" parent="."]
+[node name="HUD" type="Sprite2D" parent="." unique_id=822325572]
 position = Vector2(576, 232)
 scale = Vector2(5.0087, 4.18018)
 texture = ExtResource("3_rca61")
 
-[node name="Menu" type="Control" parent="."]
+[node name="Menu" type="Control" parent="." unique_id=550714963]
 layout_mode = 3
 anchors_preset = 0
 offset_top = 464.0
 offset_right = 1152.0
 offset_bottom = 648.0
 
-[node name="p1_name" type="Label" parent="Menu"]
+[node name="p1_name" type="Label" parent="Menu" unique_id=1603556111]
 layout_mode = 0
 offset_left = 716.0
 offset_top = -117.0
@@ -52,7 +52,7 @@ theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 24
 text = "Riolu"
 
-[node name="p2_name" type="Label" parent="Menu"]
+[node name="p2_name" type="Label" parent="Menu" unique_id=5798394]
 layout_mode = 0
 offset_left = 112.0
 offset_top = -407.0
@@ -63,14 +63,14 @@ theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 24
 text = "Ralts"
 
-[node name="TextureRect" type="TextureRect" parent="Menu"]
+[node name="TextureRect" type="TextureRect" parent="Menu" unique_id=1044697793]
 layout_mode = 0
 offset_right = 1152.0
 offset_bottom = 184.0
 texture = ExtResource("5_1i8jf")
 expand_mode = 1
 
-[node name="Label" type="Label" parent="Menu"]
+[node name="Label" type="Label" parent="Menu" unique_id=832186301]
 layout_mode = 0
 offset_left = 56.0
 offset_top = 31.0
@@ -82,48 +82,48 @@ theme_override_font_sizes/font_size = 20
 text = "Pedro Ferrari"
 autowrap_mode = 3
 
-[node name="CenterContainer" type="CenterContainer" parent="Menu"]
+[node name="CenterContainer" type="CenterContainer" parent="Menu" unique_id=1019156842]
 layout_mode = 0
 offset_left = 690.0
 offset_top = 29.0
 offset_right = 1115.0
 offset_bottom = 156.0
 
-[node name="GridContainer" type="GridContainer" parent="Menu/CenterContainer"]
+[node name="GridContainer" type="GridContainer" parent="Menu/CenterContainer" unique_id=1230669402]
 clip_contents = true
 layout_mode = 2
 theme_override_constants/h_separation = 70
 theme_override_constants/v_separation = 10
 columns = 2
 
-[node name="Button" type="Button" parent="Menu/CenterContainer/GridContainer"]
+[node name="Button" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=440891838]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
 text = "10
 "
 
-[node name="Button2" type="Button" parent="Menu/CenterContainer/GridContainer"]
+[node name="Button2" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=614289303]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
 text = "20
 "
 
-[node name="Button3" type="Button" parent="Menu/CenterContainer/GridContainer"]
+[node name="Button3" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=2136748284]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
 text = "30
 "
 
-[node name="Button4" type="Button" parent="Menu/CenterContainer/GridContainer"]
+[node name="Button4" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=1957025468]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
 text = "40"
 
-[node name="ProgressBarP1" type="ProgressBar" parent="Menu"]
+[node name="ProgressBarP1" type="ProgressBar" parent="Menu" unique_id=1713319722]
 layout_mode = 0
 offset_left = 771.0
 offset_top = -68.0
@@ -133,7 +133,7 @@ theme_override_styles/background = SubResource("StyleBoxFlat_1i8jf")
 theme_override_styles/fill = SubResource("StyleBoxFlat_svpld")
 show_percentage = false
 
-[node name="ProgressBarP2" type="ProgressBar" parent="Menu"]
+[node name="ProgressBarP2" type="ProgressBar" parent="Menu" unique_id=413885436]
 layout_mode = 0
 offset_left = 170.0
 offset_top = -352.0
@@ -143,11 +143,11 @@ theme_override_styles/background = SubResource("StyleBoxFlat_rum4d")
 theme_override_styles/fill = SubResource("StyleBoxFlat_svpld")
 show_percentage = false
 
-[node name="Battle_Transition" parent="." instance=ExtResource("7_svpld")]
+[node name="Battle_Transition" parent="." unique_id=101996861 instance=ExtResource("7_svpld")]
 visible = false
 z_index = 1
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=242177417]
 stream = ExtResource("8_rum4d")
 
 [connection signal="pressed" from="Menu/CenterContainer/GridContainer/Button" to="." method="_on_button_pressed"]

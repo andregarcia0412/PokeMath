@@ -29,829 +29,444 @@ var pokemons = ["riolu", "ralts", "axew", "beelsprout", "vulpix", "sandile", "po
 
 var questions = [
 	{
-		"question":"Tenho 3 caixas com 24 brinquedos cada. Quantos brinquedos no total?",
-		"answer1":"48",
-		"answer2":"60",
-		"answer3":"50",
-		"answer4":"72",
-		"right_answer":"72"
-	},
-	{
-		"question":"Uma corrida tem 5 voltas de 400 metros. Qual é a distância total?",
-		"answer1":"1500",
-		"answer2":"1800",
-		"answer3":"1600",
-		"answer4":"2000",
-		"right_answer":"2000"
-	},
-	{
-		"question":"Um trem tem 10 vagões, e cada vagão tem 48 lugares. Quantos lugares há no total?",
-		"answer1":"420",
-		"answer2":"460",
-		"answer3":"500",
-		"answer4":"480",
-		"right_answer":"480"
-	},
-	{
-		"question":"Em uma sala há 8 fileiras com 6 carteiras em cada. Quantas carteiras há?",
-		"answer1":"42",
-		"answer2":"36",
-		"answer3":"60",
-		"answer4":"48",
-		"right_answer":"48"
-	},
-	{
-		"question":"Um aluno leu 45 páginas por dia durante 7 dias. Quantas páginas ele leu?",
-		"answer1":"270",
-		"answer2":"250",
-		"answer3":"400",
-		"answer4":"315",
-		"right_answer":"315"
-	},
-	{
-		"question":"Uma loja vende 25 camisetas por dia. Quantas em 4 dias?",
-		"answer1":"50",
-		"answer2":"75",
-		"answer3":"120",
-		"answer4":"100",
-		"right_answer":"100"
-	},
-	{
-		"question":"Se um litro de suco serve 4 copos, quantos copos servem 6 litros?",
-		"answer1":"20",
-		"answer2":"18",
-		"answer3":"30",
-		"answer4":"24",
-		"right_answer":"24"
-	},
-	{
-		"question":"Um pacote tem 250 gramas. Quantos gramas há em 5 pacotes?",
-		"answer1":"1000",
-		"answer2":"1100",
-		"answer3":"1300",
-		"answer4":"1250",
-		"right_answer":"1250"
-	},
-	{
-		"question":"Em uma fazenda há 12 vacas, e cada vaca tem 4 patas. Quantas patas no total?",
-		"answer1":"36",
-		"answer2":"50",
-		"answer3":"60",
-		"answer4":"48",
-		"right_answer":"48"
-	},
-	{
-		"question":"Uma caixa pesa 8 kg. Quantas caixas pesam 64 kg?",
-		"answer1":"6",
-		"answer2":"10",
-		"answer3":"9",
-		"answer4":"8",
-		"right_answer":"8"
-	},
-	{
-		"question":"Uma pizza custa R$ 32. Quanto custam 3 pizzas iguais?",
-		"answer1":"90",
-		"answer2":"94",
-		"answer3":"80",
-		"answer4":"96",
-		"right_answer":"96"
-	},
-	{
-		"question":"Um caderno custa R$ 14 e uma caneta R$ 5. Quanto custam juntos?",
-		"answer1":"15",
-		"answer2":"20",
-		"answer3":"10",
-		"answer4":"19",
-		"right_answer":"19"
-	},
-	{
-		"question":"Tenho R$ 200 e compro um jogo de R$ 135. Quanto sobra?",
-		"answer1":"55",
-		"answer2":"80",
-		"answer3":"50",
-		"answer4":"65",
-		"right_answer":"65"
-	},
-	{
-		"question":"Um número somado com 45 dá 120. Qual é esse número?",
-		"answer1":"60",
-		"answer2":"70",
-		"answer3":"90",
-		"answer4":"75",
-		"right_answer":"75"
-	},
-	{
-		"question":"A soma de três números é 90. Se dois deles são 25 e 30, qual é o terceiro?",
-		"answer1":"25",
-		"answer2":"40",
-		"answer3":"50",
-		"answer4":"35",
-		"right_answer":"35"
-	},
-	{
-		"question":"Ana tem 12 balas e dá metade para seu amigo. Com quantas ela fica?",
-		"answer1":"8",
-		"answer2":"4",
-		"answer3":"3",
-		"answer4":"6",
-		"right_answer":"6"
-	},
-	{
-		"question":"Um cachorro come 2 latas de ração por dia. Quantas latas ele come em uma semana?",
-		"answer1":"10",
-		"answer2":"12",
-		"answer3":"20",
-		"answer4":"14",
-		"right_answer":"14"
-	},
-	{
-		"question":"João tinha 50 reais. Comprou um lanche de 18 reais e um suco de 7 reais. Quanto sobrou?",
-		"answer1":"30",
-		"answer2":"20",
-		"answer3":"27",
-		"answer4":"25",
-		"right_answer":"25"
-	},
-	{
-		"question":"Um bolo foi dividido em 10 fatias. Se 4 foram comidas, qual fração restou?",
-		"answer1":"4/10",
-		"answer2":"6/8",
-		"answer3":"3/10",
-		"answer4":"6/10",
-		"right_answer":"6/10"
-	},
-	{
-		"question":"Uma caixa tem 24 garrafas. Se já foram usadas 9, quantas ainda restam?",
-		"answer1":"16",
-		"answer2":"12",
-		"answer3":"10",
-		"answer4":"15",
-		"right_answer":"15"
-	},
-	{
-		"question":"Um trem tem 8 vagões, e cada vagão leva 30 pessoas. Quantas pessoas cabem no trem inteiro?",
-		"answer1":"200",
-		"answer2":"220",
-		"answer3":"300",
-		"answer4":"240",
-		"right_answer":"240"
-	},
-	{
-		"question":"Um livro tem 120 páginas. Se Pedro lê 15 por dia, em quantos dias ele termina?",
-		"answer1":"10",
-		"answer2":"5",
-		"answer3":"6",
-		"answer4":"8",
-		"right_answer":"8"
-	},
-	{
-		"question":"Uma caixa tem 36 ovos. Se cada bandeja tem 12, quantas bandejas há?",
-		"answer1":"2",
-		"answer2":"4",
-		"answer3":"1",
-		"answer4":"3",
-		"right_answer":"3"
-	},
-	{
-		"question":"Um carro percorre 60 km por hora. Quantos km ele percorre em 4 horas?",
-		"answer1":"200",
-		"answer2":"220",
-		"answer3":"180",
-		"answer4":"240",
-		"right_answer":"240"
-	},
-	{
-		"question":"Maria comprou 3 brinquedos de R$ 25 cada. Quanto ela pagou no total?",
-		"answer1":"70",
-		"answer2":"65",
-		"answer3":"60",
-		"answer4":"75",
-		"right_answer":"75"
-	},
-	{
-		"question":"Um pacote com 9 balas é dividido igualmente entre 3 crianças. Quantas balas cada uma ganha?",
-		"answer1":"2",
-		"answer2":"4",
-		"answer3":"1",
-		"answer4":"3",
-		"right_answer":"3"
-	},
-	{
-		"question":"Um tanque cheio tem 60 litros de água. Foram usados 25 litros. Quantos ainda restam?",
-		"answer1":"30",
-		"answer2":"20",
-		"answer3":"50",
-		"answer4":"35",
-		"right_answer":"35"
-	},
-	{
-		"question":"Se 1 chocolate custa R$ 8, quanto custam 5 chocolates iguais?",
-		"answer1":"30",
-		"answer2":"45",
-		"answer3":"50",
-		"answer4":"40",
-		"right_answer":"40"
-	},
-	{
-		"question":"Uma árvore tem 15 maçãs. Se caem 6, quantas ficam?",
-		"answer1":"8",
-		"answer2":"12",
-		"answer3":"5",
-		"answer4":"9",
-		"right_answer":"9"
-	},
-	{
-		"question":"Uma mochila pesa 3 kg. Duas mochilas iguais pesam quanto?",
-		"answer1":"5",
-		"answer2":"9",
-		"answer3":"8",
-		"answer4":"6",
-		"right_answer":"6"
-	},
-	{
-		"question":"Um ônibus tem 40 lugares e 27 estão ocupados. Quantos ainda estão vazios?",
-		"answer1":"10",
-		"answer2":"20",
-		"answer3":"5",
-		"answer4":"13",
-		"right_answer":"13"
-	},
-	{
-		"question":"Se uma pizza custa R$ 36 e vai ser dividida entre 4 pessoas, quanto cada uma paga?",
-		"answer1":"10",
-		"answer2":"8",
-		"answer3":"12",
-		"answer4":"9",
-		"right_answer":"9"
-	},
-	{
-		"question":"Um pote tem 100 balas. Se ¼ foi comido, quantas sobraram?",
-		"answer1":"50",
-		"answer2":"60",
-		"answer3":"25",
-		"answer4":"75",
-		"right_answer":"75"
-	},
-	{
-		"question":"Um número somado a 37 resulta em 100. Qual é o número?",
-		"answer1":"50",
-		"answer2":"70",
-		"answer3":"80",
-		"answer4":"63",
-		"right_answer":"63"
-	},
-	{
-		"question":"Complete a sequência: 2, 4, 6, 8, _",
-		"answer1":"12",
-		"answer2":"6",
-		"answer3":"11",
-		"answer4":"10",
-		"right_answer":"10"
-	},
-	{
-		"question":"Complete: 5, 10, 15, 20, _",
-		"answer1":"25",
-		"answer2":"22",
-		"answer3":"28",
-		"answer4":"30",
-		"right_answer":"25"
-	},
-	{
-		"question":"Complete: 1, 2, 4, 8, 16, _",
-		"answer1":"20",
-		"answer2":"30",
-		"answer3":"10",
-		"answer4":"32",
-		"right_answer":"32"
-	},
-	{
-		"question":"Complete: 100, 90, 80, 70, _",
-		"answer1":"60",
-		"answer2":"55",
-		"answer3":"75",
-		"answer4":"65",
-		"right_answer":"60"
-	},
-	{
-		"question":"Complete: 7, 14, 21, 28, _",
-		"answer1":"32",
-		"answer2":"36",
-		"answer3":"30",
-		"answer4":"35",
-		"right_answer":"35"
-	},
-	{
-		"question":"Qual número vem depois de 3, 6, 12, 24, _?",
-		"answer1":"36",
-		"answer2":"30",
-		"answer3":"50",
-		"answer4":"48",
-		"right_answer":"48"
-	},
-	{
-		"question":"Em uma sequência: 9, 7, 5, 3, _ — qual é o próximo número?",
-		"answer1":"1",
-		"answer2":"4",
-		"answer3":"0",
-		"answer4":"2",
-		"right_answer":"1"
-	},
-	{
-		"question":"Se 2 → 4, 3 → 6, 4 → 8, então 5 → _",
-		"answer1":"12",
-		"answer2":"9",
-		"answer3":"15",
-		"answer4":"10",
-		"right_answer":"10"
-	},
-	{
-		"question":"Se o dobro de um número é 18, qual é o número?",
-		"answer1":"10",
-		"answer2":"8",
-		"answer3":"12",
-		"answer4":"9",
-		"right_answer":"9"
-	},
-	{
-		"question":"Um número mais 5 é igual ao dobro de 7. Qual é o número?",
-		"answer1":"9",
-		"answer2":"10",
-		"answer3":"12",
-		"answer4":"14",
-		"right_answer":"9"
-	},
-	{
-		"question":"Se 1 gato tem 4 patas, quantas patas têm 7 gatos?",
-		"answer1":"20",
-		"answer2":"30",
-		"answer3":"32",
-		"answer4":"28",
-		"right_answer":"28"
-	},
-	{
-		"question":"O dobro de um número é 24. Qual é o número?",
-		"answer1":"10",
-		"answer2":"14",
-		"answer3":"20",
-		"answer4":"12",
-		"right_answer":"12"
-	},
-	{
-		"question":"O triplo de um número é 27. Qual é o número?",
-		"answer1":"12",
-		"answer2":"10",
-		"answer3":"8",
-		"answer4":"9",
-		"right_answer":"9"
-	},
-	{
-		"question":"Qual é o próximo número: 10, 20, 30, 40, _?",
-		"answer1":"45",
-		"answer2":"60",
-		"answer3":"55",
-		"answer4":"50",
-		"right_answer":"50"
-	},
-	{
-		"question":"Qual é o próximo número: 81, 64, 49, 36, _?",
-		"answer1":"30",
-		"answer2":"20",
-		"answer3":"28",
-		"answer4":"25",
-		"right_answer":"25"
-	},
-	{
-		"question":"Um número é maior que 25 e menor que 30. É múltiplo de 3. Qual é o número?",
-		"answer1":"27",
-		"answer2":"29",
-		"answer3":"26",
-		"answer4":"28",
-		"right_answer":"27"
-	},
-	{
-		"question":"Se 5 + 5 = 10, 6 + 6 = 12, 7 + 7 = _",
-		"answer1":"14",
-		"answer2":"16",
-		"answer3":"10",
-		"answer4":"18",
-		"right_answer":"14"
-	},
-	{
-		"question":"Se a sequência é 2, 5, 8, 11, 14... Qual o próximo número?",
-		"answer1":"17",
-		"answer2":"15",
-		"answer3":"18",
-		"answer4":"19",
-		"right_answer":"17"
-	},
-	{
-		"question":"Em uma sequência: 3, 9, 27, _ — qual vem a seguir?",
-		"answer1":"60",
-		"answer2":"90",
-		"answer3":"100",
-		"answer4":"81",
-		"right_answer":"81"
-	},
-	{
-		"question":"Se ¼ de um número é 5, qual é o número?",
-		"answer1":"15",
-		"answer2":"10",
-		"answer3":"30",
-		"answer4":"20",
-		"right_answer":"20"
-	},
-	{
-		"question": "Quanto é 50 + 40?",
-		"answer1": "80",
-		"answer2": "90",
-		"answer3": "100",
-		"answer4": "70",
-		"right_answer": "90"
-	},
-	{
-		"question": "Quanto é 100 - 30?",
-		"answer1": "70",
-		"answer2": "60",
-		"answer3": "80",
-		"answer4": "50",
-		"right_answer": "70"
-	},
-	{
-		"question": "Quanto é 5 x 5?",
-		"answer1": "20",
-		"answer2": "30",
-		"answer3": "25",
-		"answer4": "35",
-		"right_answer": "25"
-	},
-	{
-		"question": "Quanto é 18 dividido por 2?",
-		"answer1": "8",
-		"answer2": "10",
-		"answer3": "7",
-		"answer4": "9",
-		"right_answer": "9"
-	},
-	{
-		"question": "Qual é o dobro de 10?",
-		"answer1": "20",
-		"answer2": "15",
-		"answer3": "30",
-		"answer4": "12",
-		"right_answer": "20"
-	},
-	{
-		"question": "Qual é a metade de 20?",
-		"answer1": "5",
-		"answer2": "10",
-		"answer3": "15",
-		"answer4": "8",
-		"right_answer": "10"
-	},
-	{
-		"question": "Qual número vem depois de 999?",
-		"answer1": "100",
-		"answer2": "998",
-		"answer3": "1001",
-		"answer4": "1000",
-		"right_answer": "1000"
-	},
-	{
-		"question": "Quanto é 200 + 300?",
-		"answer1": "500",
-		"answer2": "400",
-		"answer3": "600",
-		"answer4": "450",
-		"right_answer": "500"
-	},
-	{
-		"question": "Quanto é 500 - 100?",
-		"answer1": "300",
-		"answer2": "350",
-		"answer3": "450",
-		"answer4": "400",
-		"right_answer": "400"
-	},
-	{
-		"question": "Quanto é 7 x 3?",
-		"answer1": "20",
-		"answer2": "21",
-		"answer3": "18",
-		"answer4": "24",
-		"right_answer": "21"
-	},
-	{
-		"question": "Quantos minutos tem 1 hora?",
-		"answer1": "30",
-		"answer2": "50",
-		"answer3": "60",
-		"answer4": "100",
-		"right_answer": "60"
-	},
-	{
-		"question": "Quantos cm tem 1 metro?",
-		"answer1": "10",
-		"answer2": "100",
-		"answer3": "50",
-		"answer4": "1000",
-		"right_answer": "100"
-	},
-	{
-		"question": "Quanto é 15 + 15?",
-		"answer1": "30",
-		"answer2": "25",
-		"answer3": "35",
-		"answer4": "20",
-		"right_answer": "30"
-	},
-	{
-		"question": "Quanto é 45 - 5?",
-		"answer1": "35",
-		"answer2": "50",
-		"answer3": "40",
-		"answer4": "30",
-		"right_answer": "40"
-	},
-	{
-		"question": "Quanto é 10 x 8?",
-		"answer1": "70",
-		"answer2": "18",
-		"answer3": "90",
-		"answer4": "80",
-		"right_answer": "80"
-	},
-	{
-		"question": "Qual é o triplo de 5?",
-		"answer1": "10",
-		"answer2": "15",
-		"answer3": "20",
-		"answer4": "8",
-		"right_answer": "15"
-	},
-	{
-		"question": "Qual número é 'Mil e vinte'?",
-		"answer1": "1002",
-		"answer2": "1200",
-		"answer3": "1020",
-		"answer4": "10020",
-		"right_answer": "1020"
-	},
-	{
-		"question": "Quanto vale o '3' no número 135?",
-		"answer1": "3",
-		"answer2": "300",
-		"answer3": "30",
-		"answer4": "35",
-		"right_answer": "30"
-	},
-	{
-		"question": "Complete: 10, 15, 20, _",
-		"answer1": "22",
-		"answer2": "30",
-		"answer3": "25",
-		"answer4": "35",
-		"right_answer": "25"
-	},
-	{
-		"question": "Quanto é 9 + 8?",
-		"answer1": "16",
-		"answer2": "17",
-		"answer3": "18",
-		"answer4": "15",
-		"right_answer": "17"
-	},
-	{
-		"question": "Quanto é 25 - 6?",
-		"answer1": "19",
-		"answer2": "20",
-		"answer3": "18",
-		"answer4": "21",
-		"right_answer": "19"
-	},
-	{
-		"question": "Quanto é 6 x 4?",
-		"answer1": "20",
-		"answer2": "18",
-		"answer3": "24",
-		"answer4": "22",
-		"right_answer": "24"
-	},
-	{
-		"question": "Quanto é 30 dividido por 3?",
-		"answer1": "5",
-		"answer2": "10",
-		"answer3": "15",
-		"answer4": "8",
-		"right_answer": "10"
-	},
-	{
-		"question": "Quantos dias tem uma semana?",
-		"answer1": "5",
-		"answer2": "6",
-		"answer3": "7",
-		"answer4": "8",
-		"right_answer": "7"
-	},
-	{
-		"question": "Quanto é 1.000 + 500?",
-		"answer1": "1005",
-		"answer2": "1500",
-		"answer3": "1050",
-		"answer4": "2000",
-		"right_answer": "1500"
-	},
-	{
-		"question": "Quanto é 70 - 15?",
-		"answer1": "65",
-		"answer2": "55",
-		"answer3": "60",
-		"answer4": "50",
-		"right_answer": "55"
-	},
-	{
-		"question": "Quanto é 9 x 2?",
-		"answer1": "16",
-		"answer2": "18",
-		"answer3": "20",
-		"answer4": "14",
-		"right_answer": "18"
-	},
-	{
-		"question": "Qual é a metade de 16?",
-		"answer1": "8",
-		"answer2": "7",
-		"answer3": "9",
-		"answer4": "6",
-		"right_answer": "8"
-	},
-	{
-		"question": "Quanto é 8 + 7?",
-		"answer1": "15",
-		"answer2": "16",
-		"answer3": "14",
-		"answer4": "13",
-		"right_answer": "15"
-	},
-	{
-		"question": "Complete: 50, 40, 30, _",
-		"answer1": "20",
-		"answer2": "10",
-		"answer3": "25",
-		"answer4": "0",
-		"right_answer": "20"
-	},
-	{
-		"question": "Quanto vale 3 notas de 10?",
-		"answer1": "13",
-		"answer2": "3",
-		"answer3": "30",
-		"answer4": "300",
-		"right_answer": "30"
-	},
-	{
-		"question": "Quanto é 25 + 25?",
-		"answer1": "40",
-		"answer2": "45",
-		"answer3": "60",
-		"answer4": "50",
-		"right_answer": "50"
-	},
-	{
-		"question": "Quanto é 88 - 8?",
-		"answer1": "80",
-		"answer2": "88",
-		"answer3": "70",
-		"answer4": "78",
-		"right_answer": "80"
-	},
-	{
-		"question": "Quanto é 7 x 7?",
-		"answer1": "42",
-		"answer2": "49",
-		"answer3": "56",
-		"answer4": "47",
-		"right_answer": "49"
-	},
-	{
-		"question": "Quanto é 15 dividido por 3?",
-		"answer1": "5",
-		"answer2": "6",
-		"answer3": "4",
-		"answer4": "7",
-		"right_answer": "5"
-	},
-	{
-		"question": "Qual é o dobro de 7?",
-		"answer1": "12",
-		"answer2": "14",
-		"answer3": "16",
-		"answer4": "10",
-		"right_answer": "14"
-	},
-	{
-		"question": "Quantos gramas (g) tem 1 quilo (kg)?",
-		"answer1": "10",
-		"answer2": "100",
-		"answer3": "1000",
-		"answer4": "500",
-		"right_answer": "1000"
-	},
-	{
-		"question": "Quanto é 9 + 9?",
-		"answer1": "18",
-		"answer2": "16",
-		"answer3": "20",
-		"answer4": "19",
-		"right_answer": "18"
-	},
-	{
-		"question": "Quanto é 32 - 10?",
-		"answer1": "20",
-		"answer2": "22",
-		"answer3": "12",
-		"answer4": "25",
-		"right_answer": "22"
-	},
-	{
-		"question": "Quanto é 8 x 4?",
-		"answer1": "30",
-		"answer2": "34",
-		"answer3": "32",
-		"answer4": "28",
-		"right_answer": "32"
-	},
-	{
-		"question": "Qual é a metade de 100?",
-		"answer1": "25",
-		"answer2": "50",
-		"answer3": "75",
-		"answer4": "10",
-		"right_answer": "50"
-	},
-	{
-		"question": "Qual número é 'Dois mil e três'?",
-		"answer1": "2003",
-		"answer2": "2030",
-		"answer3": "2300",
-		"answer4": "20003",
-		"right_answer": "2003"
-	},
-	{
-		"question": "Quanto vale o '5' no número 521?",
-		"answer1": "5",
-		"answer2": "50",
-		"answer3": "500",
-		"answer4": "5000",
-		"right_answer": "500"
-	},
-	{
-		"question": "Quanto é 130 + 20?",
-		"answer1": "140",
-		"answer2": "150",
-		"answer3": "160",
-		"answer4": "145",
-		"right_answer": "150"
-	},
-	{
-		"question": "Quanto é 90 - 20?",
-		"answer1": "70",
-		"answer2": "60",
-		"answer3": "80",
-		"answer4": "75",
-		"right_answer": "70"
-	},
-	{
-		"question": "Quanto é 6 x 3?",
-		"answer1": "15",
-		"answer2": "16",
-		"answer3": "18",
-		"answer4": "21",
-		"right_answer": "18"
-	},
-	{
-		"question": "Quanto é 25 dividido por 5?",
-		"answer1": "4",
-		"answer2": "5",
-		"answer3": "6",
-		"answer4": "10",
-		"right_answer": "5"
-	},
-	{
-		"question": "Quanto é 40 + 30?",
-		"answer1": "60",
-		"answer2": "80",
-		"answer3": "70",
-		"answer4": "75",
-		"right_answer": "70"
-	},
-	{
-		"question": "Quantos metros tem 200 cm?",
-		"answer1": "2",
-		"answer2": "20",
-		"answer3": "1",
-		"answer4": "200",
-		"right_answer": "2"
-	}
+	"question": "Qual é o cardinal de {1, 2, 3, 4}?",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "2",
+	"right_answer": "4"
+},
+{
+	"question": "O conjunto {a, e, i, o, u} é:",
+	"answer1": "Vazio",
+	"answer2": "Finito",
+	"answer3": "Infinito",
+	"answer4": "Unitário",
+	"right_answer": "Finito"
+},
+{
+	"question": "O conjunto dos números pares menores que 10 é:",
+	"answer1": "{2, 4, 6, 8}",
+	"answer2": "{1, 3, 5, 7, 9}",
+	"answer3": "{0, 2, 4, 6, 8}",
+	"answer4": "{2, 4, 6, 8, 10}",
+	"right_answer": "{2, 4, 6, 8}"
+},
+{
+	"question": "O conjunto vazio é representado por:",
+	"answer1": "{}",
+	"answer2": "{0}",
+	"answer3": "0",
+	"answer4": "[]",
+	"right_answer": "{}"
+},
+{
+	"question": "Se A = {1,2,3} e B = {3,4,5}, A ∩ B é:",
+	"answer1": "{1,2,3,4,5}",
+	"answer2": "{3}",
+	"answer3": "{1,2}",
+	"answer4": "{4,5}",
+	"right_answer": "{3}"
+},
+{
+	"question": "Se A = {a,b,c} e B = {b,c,d}, A ∪ B é:",
+	"answer1": "{a,b,c,d}",
+	"answer2": "{b,c}",
+	"answer3": "{a,d}",
+	"answer4": "{a,b,c}",
+	"right_answer": "{a,b,c,d}"
+},
+{
+	"question": "O cardinal do conjunto {x | x é vogal em 'casa'} é:",
+	"answer1": "1",
+	"answer2": "2",
+	"answer3": "3",
+	"answer4": "0",
+	"right_answer": "2"
+},
+{
+	"question": "Se A = {1,2,3} e B = {2,3,4}, quantos elementos tem A ∪ B?",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "2",
+	"right_answer": "4"
+},
+{
+	"question": "O conjunto das letras da palavra 'matemática' tem cardinal:",
+	"answer1": "5",
+	"answer2": "6",
+	"answer3": "7",
+	"answer4": "8",
+	"right_answer": "6"
+},
+{
+	"question": "Se A = {1,2,3,4} e B = {3,4,5,6}, quantos elementos tem A ∩ B?",
+	"answer1": "1",
+	"answer2": "2",
+	"answer3": "3",
+	"answer4": "4",
+	"right_answer": "2"
+},
+{
+	"question": "O Princípio da Inclusão diz que |A ∪ B| = |A| + |B| - ...?",
+	"answer1": "|A ∩ B|",
+	"answer2": "|A|",
+	"answer3": "|B|",
+	"answer4": "|A - B|",
+	"right_answer": "|A ∩ B|"
+},
+{
+	"question": "Se A = {1,2,3}, B = {3,4,5}, |A ∪ B| é:",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "6",
+	"right_answer": "5"
+},
+{
+	"question": "O conjunto das consoantes em 'pipa' é:",
+	"answer1": "{p}",
+	"answer2": "{p, p}",
+	"answer3": "{p, i}",
+	"answer4": "{i, a}",
+	"right_answer": "{p}"
+},
+{
+	"question": "O conjunto das letras de 'banana' tem cardinal:",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "6",
+	"right_answer": "3"
+},
+{
+	"question": "Se A = {1,2,3,4,5}, quantos subconjuntos tem A?",
+	"answer1": "10",
+	"answer2": "16",
+	"answer3": "32",
+	"answer4": "25",
+	"right_answer": "32"
+},
+{
+	"question": "O conjunto das raízes de x²-1=0 é:",
+	"answer1": "{1, -1}",
+	"answer2": "{0, 1}",
+	"answer3": "{-1, 0, 1}",
+	"answer4": "{1}",
+	"right_answer": "{1, -1}"
+},
+{
+	"question": "Se A = {a,b}, o conjunto das partes de A tem cardinal:",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "4"
+},
+{
+	"question": "O conjunto dos divisores de 6 é:",
+	"answer1": "{1,2,3,6}",
+	"answer2": "{2,3,6}",
+	"answer3": "{1,2,3,4,5,6}",
+	"answer4": "{1,3,6}",
+	"right_answer": "{1,2,3,6}"
+},
+{
+	"question": "Se A = {1,2,3}, B = {2,3,4}, |A ∩ B| é:",
+	"answer1": "1",
+	"answer2": "2",
+	"answer3": "3",
+	"answer4": "4",
+	"right_answer": "2"
+},
+{
+	"question": "O conjunto dos números naturais menores que 5 é:",
+	"answer1": "{1,2,3,4,5}",
+	"answer2": "{0,1,2,3,4}",
+	"answer3": "{0,1,2,3,4,5}",
+	"answer4": "{1,2,3,4}",
+	"right_answer": "{0,1,2,3,4}"
+},
+{
+	"question": "Se A = {1,2,3}, B = {3,4,5}, então |A ∪ B| - |A ∩ B| é:",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "4"
+},{
+	"question": "Qual é o conjunto das letras da palavra 'livro'?",
+	"answer1": "{l, i, v, r, o}",
+	"answer2": "{l, i, v, o}",
+	"answer3": "{l, v, r, o}",
+	"answer4": "{l, i, r, o}",
+	"right_answer": "{l, i, v, r, o}"
+},
+{
+	"question": "O conjunto dos números ímpares menores que 10 é:",
+	"answer1": "{1, 3, 5, 7, 9}",
+	"answer2": "{2, 4, 6, 8}",
+	"answer3": "{1, 2, 3, 4, 5}",
+	"answer4": "{3, 5, 7, 9}",
+	"right_answer": "{1, 3, 5, 7, 9}"
+},
+{
+	"question": "O conjunto das consoantes em 'bola' é:",
+	"answer1": "{b, l}",
+	"answer2": "{b, o, l, a}",
+	"answer3": "{b, l, a}",
+	"answer4": "{b, o, l}",
+	"right_answer": "{b, l}"
+},
+{
+	"question": "O conjunto das vogais em 'universo' é:",
+	"answer1": "{u, i, e, o}",
+	"answer2": "{u, n, i, v, e, r, s, o}",
+	"answer3": "{u, i, e, r, o}",
+	"answer4": "{u, i, e, s, o}",
+	"right_answer": "{u, i, e, o}"
+},
+{
+	"question": "O conjunto dos divisores de 8 é:",
+	"answer1": "{1, 2, 4, 8}",
+	"answer2": "{2, 4, 8}",
+	"answer3": "{1, 2, 8}",
+	"answer4": "{1, 4, 8}",
+	"right_answer": "{1, 2, 4, 8}"
+},
+{
+	"question": "O conjunto das letras de 'copo' tem cardinal:",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "2",
+	"right_answer": "4"
+},
+{
+	"question": "Se A = {2, 4, 6} e B = {4, 6, 8}, A ∩ B é:",
+	"answer1": "{2, 4, 6, 8}",
+	"answer2": "{4, 6}",
+	"answer3": "{2, 8}",
+	"answer4": "{6, 8}",
+	"right_answer": "{4, 6}"
+},
+{
+	"question": "Se A = {1, 2, 3} e B = {4, 5, 6}, A ∩ B é:",
+	"answer1": "{1, 2, 3, 4, 5, 6}",
+	"answer2": "{}",
+	"answer3": "{1, 2, 3}",
+	"answer4": "{4, 5, 6}",
+	"right_answer": "{}"
+},
+{
+	"question": "O conjunto das letras de 'arara' é:",
+	"answer1": "{a, r}",
+	"answer2": "{a, r, r, a}",
+	"answer3": "{a, r, a, r, a}",
+	"answer4": "{a, r, a}",
+	"right_answer": "{a, r}"
+},
+{
+	"question": "O conjunto dos múltiplos de 3 menores que 10 é:",
+	"answer1": "{3, 6, 9}",
+	"answer2": "{3, 6, 9, 12}",
+	"answer3": "{1, 3, 6, 9}",
+	"answer4": "{3, 9}",
+	"right_answer": "{3, 6, 9}"
+},
+{
+	"question": "O conjunto das letras de 'sol' tem cardinal:",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "3"
+},
+{
+	"question": "Se A = {a, b, c}, quantos subconjuntos tem A?",
+	"answer1": "6",
+	"answer2": "8",
+	"answer3": "9",
+	"answer4": "7",
+	"right_answer": "8"
+},
+{
+	"question": "O conjunto dos divisores de 10 é:",
+	"answer1": "{1, 2, 5, 10}",
+	"answer2": "{2, 5, 10}",
+	"answer3": "{1, 5, 10}",
+	"answer4": "{1, 2, 10}",
+	"right_answer": "{1, 2, 5, 10}"
+},
+{
+	"question": "O conjunto das letras de 'teto' é:",
+	"answer1": "{t, e, o}",
+	"answer2": "{t, e, t, o}",
+	"answer3": "{t, e, t}",
+	"answer4": "{t, o, e}",
+	"right_answer": "{t, e, o}"
+},
+{
+	"question": "O conjunto dos números naturais menores que 3 é:",
+	"answer1": "{0, 1, 2}",
+	"answer2": "{1, 2, 3}",
+	"answer3": "{1, 2}",
+	"answer4": "{0, 1, 2, 3}",
+	"right_answer": "{0, 1, 2}"
+},
+{
+	"question": "O conjunto das letras de 'dado' tem cardinal:",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "2"
+},
+{
+	"question": "Se A = {1, 2, 3, 4}, quantos subconjuntos tem A?",
+	"answer1": "8",
+	"answer2": "16",
+	"answer3": "12",
+	"answer4": "10",
+	"right_answer": "16"
+},
+{
+	"question": "O conjunto dos divisores de 12 é:",
+	"answer1": "{1, 2, 3, 4, 6, 12}",
+	"answer2": "{2, 3, 4, 6, 12}",
+	"answer3": "{1, 3, 6, 12}",
+	"answer4": "{1, 2, 4, 12}",
+	"right_answer": "{1, 2, 3, 4, 6, 12}"
+},
+{
+	"question": "O conjunto das letras de 'foca' é:",
+	"answer1": "{f, o, c, a}",
+	"answer2": "{f, o, a}",
+	"answer3": "{f, c, a}",
+	"answer4": "{f, o, c}",
+	"right_answer": "{f, o, c, a}"
+},
+{
+	"question": "O conjunto dos múltiplos de 2 menores que 10 é:",
+	"answer1": "{2, 4, 6, 8}",
+	"answer2": "{2, 4, 6, 8, 10}",
+	"answer3": "{2, 4, 8}",
+	"answer4": "{2, 6, 8}",
+	"right_answer": "{2, 4, 6, 8}"
+},
+{
+	"question": "O conjunto das letras de 'gato' tem cardinal:",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "2",
+	"right_answer": "4"
+},
+{
+	"question": "Se A = {1, 3, 5}, B = {2, 4, 6}, A ∪ B é:",
+	"answer1": "{1, 2, 3, 4, 5, 6}",
+	"answer2": "{1, 3, 5, 2, 4, 6}",
+	"answer3": "{1, 2, 3, 4, 5}",
+	"answer4": "{2, 4, 6}",
+	"right_answer": "{1, 2, 3, 4, 5, 6}"
+},
+{
+	"question": "O conjunto das letras de 'pato' é:",
+	"answer1": "{p, a, t, o}",
+	"answer2": "{p, t, o}",
+	"answer3": "{p, a, o}",
+	"answer4": "{p, a, t}",
+	"right_answer": "{p, a, t, o}"
+},
+{
+	"question": "O conjunto dos divisores de 9 é:",
+	"answer1": "{1, 3, 9}",
+	"answer2": "{1, 9}",
+	"answer3": "{3, 9}",
+	"answer4": "{1, 2, 3, 9}",
+	"right_answer": "{1, 3, 9}"
+},
+{
+	"question": "O conjunto das letras de 'mala' tem cardinal:",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "3"
+},
+{
+	"question": "Se A = {2, 4, 6, 8}, quantos subconjuntos tem A?",
+	"answer1": "8",
+	"answer2": "12",
+	"answer3": "16",
+	"answer4": "10",
+	"right_answer": "16"
+},
+{
+	"question": "O conjunto dos múltiplos de 5 menores que 20 é:",
+	"answer1": "{5, 10, 15}",
+	"answer2": "{5, 10, 15, 20}",
+	"answer3": "{5, 15, 20}",
+	"answer4": "{5, 10, 20}",
+	"right_answer": "{5, 10, 15}"
+},
+{
+	"question": "O conjunto das letras de 'bala' é:",
+	"answer1": "{b, a, l}",
+	"answer2": "{b, a, l, a}",
+	"answer3": "{b, l, a}",
+	"answer4": "{b, a, l, b}",
+	"right_answer": "{b, a, l}"
+},
+{
+	"question": "O conjunto dos divisores de 15 é:",
+	"answer1": "{1, 3, 5, 15}",
+	"answer2": "{1, 5, 15}",
+	"answer3": "{3, 5, 15}",
+	"answer4": "{1, 3, 15}",
+	"right_answer": "{1, 3, 5, 15}"
+},
+{
+	"question": "O conjunto das letras de 'casa' tem cardinal:",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "3"
+},
+{
+	"question": "Se A = {1, 2, 3, 4, 5, 6}, quantos subconjuntos tem A?",
+	"answer1": "32",
+	"answer2": "64",
+	"answer3": "16",
+	"answer4": "12",
+	"right_answer": "64"
+},
+{
+	"question": "O conjunto dos múltiplos de 4 menores que 20 é:",
+	"answer1": "{4, 8, 12, 16}",
+	"answer2": "{4, 8, 12, 16, 20}",
+	"answer3": "{4, 8, 12, 20}",
+	"answer4": "{4, 8, 16, 20}",
+	"right_answer": "{4, 8, 12, 16}"
+},
+{
+	"question": "O conjunto das letras de 'pipa' é:",
+	"answer1": "{p, i, a}",
+	"answer2": "{p, i, p, a}",
+	"answer3": "{p, a, i}",
+	"answer4": "{p, i, p}",
+	"right_answer": "{p, i, a}"
+},
+{
+	"question": "O conjunto dos divisores de 7 é:",
+	"answer1": "{1, 7}",
+	"answer2": "{1, 2, 7}",
+	"answer3": "{7}",
+	"answer4": "{1, 2, 3, 7}",
+	"right_answer": "{1, 7}"
+}
 ]
 
 var positions = [
@@ -908,7 +523,7 @@ func load_pokemons():
 func load_question():
 	randomize()
 	answers_index.shuffle()
-	question_index = randi_range(0,102)
+	question_index = randi_range(0, questions.size() - 1)
 	
 	label.text = questions[question_index]["question"]
 	button.text = questions[question_index]["answer" + str(answers_index[0])]
