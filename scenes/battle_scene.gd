@@ -22,8 +22,28 @@ var pokemon2_start_pos: Vector2
 @onready var p2_name: Label = $Menu/p2_name
 @onready var battle_transition: Control = $Battle_Transition
 
+
 var question_index: int
 var answers_index := [1,2,3,4]
+
+# Ajusta o tamanho da fonte e do botão para caber no GridContainer
+func fit_button_text_to_container(button: Button, max_width: int, max_height: int, min_font_size := 12, max_font_size := 36) -> void:
+	var font: Font = button.get_theme_font("font")
+	var text: String = button.text
+	var font_size := max_font_size
+	var stylebox = button.get_theme_stylebox("normal")
+	var padding = 0
+	if stylebox:
+		padding = stylebox.get_margin(0) + stylebox.get_margin(2) # 0=left, 2=right
+	var available_width = max_width - padding
+	var text_size = Vector2()
+	while font_size >= min_font_size:
+		text_size = font.get_string_size(text, HORIZONTAL_ALIGNMENT_CENTER, -1, font_size)
+		if text_size.x <= available_width and text_size.y <= max_height:
+			break
+		font_size -= 1
+	button.add_theme_font_size_override("font_size", font_size)
+	button.custom_minimum_size = Vector2(text_size.x + padding, text_size.y + 8)
 
 var pokemons = ["riolu", "ralts", "axew", "beelsprout", "vulpix", "sandile", "ponita", "pikachu", "exeggute", "eevee"]
 
@@ -75,14 +95,6 @@ var questions = [
 	"answer3": "{a,d}",
 	"answer4": "{a,b,c}",
 	"right_answer": "{a,b,c,d}"
-},
-{
-	"question": "O cardinal do conjunto {x | x é vogal em 'casa'} é:",
-	"answer1": "1",
-	"answer2": "2",
-	"answer3": "3",
-	"answer4": "0",
-	"right_answer": "2"
 },
 {
 	"question": "Se A = {1,2,3} e B = {2,3,4}, quantos elementos tem A ∪ B?",
@@ -520,16 +532,29 @@ func load_pokemons():
 	pokemon1_start_pos = pokemon1.position
 	pokemon2_start_pos = pokemon2.position
 	
+
 func load_question():
 	randomize()
 	answers_index.shuffle()
 	question_index = randi_range(0, questions.size() - 1)
-	
+
 	label.text = questions[question_index]["question"]
-	button.text = questions[question_index]["answer" + str(answers_index[0])]
-	button_2.text = questions[question_index]["answer" + str(answers_index[1])]
-	button_3.text = questions[question_index]["answer" + str(answers_index[2])]
-	button_4.text = questions[question_index]["answer" + str(answers_index[3])]
+	var answers = [
+		questions[question_index]["answer" + str(answers_index[0])],
+		questions[question_index]["answer" + str(answers_index[1])],
+		questions[question_index]["answer" + str(answers_index[2])],
+		questions[question_index]["answer" + str(answers_index[3])]
+	]
+	var buttons = [button, button_2, button_3, button_4]
+
+	# Obter o tamanho máximo do botão a partir do GridContainer
+	var grid = button.get_parent()
+	var max_width = grid.size.x / grid.columns - grid.get_theme_constant("h_separation")
+	var max_height = grid.size.y / 2 - grid.get_theme_constant("v_separation")
+
+	for i in range(4):
+		buttons[i].text = answers[i]
+		fit_button_text_to_container(buttons[i], max_width, max_height)
 
 func on_player_answered(button_text:String):
 	set_buttons_disabled(true)

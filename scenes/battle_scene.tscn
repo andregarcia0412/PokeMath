@@ -9,6 +9,38 @@
 [ext_resource type="PackedScene" uid="uid://bssqs5mx5yv1t" path="res://scenes/battle_transition.tscn" id="7_svpld"]
 [ext_resource type="AudioStream" uid="uid://dmdevicw3l76d" path="res://audios/Pokemon Battle music.wav" id="8_rum4d"]
 
+[sub_resource type="InputEventKey" id="InputEventKey_rum4d"]
+device = -1
+keycode = 49
+unicode = 49
+
+[sub_resource type="Shortcut" id="Shortcut_3oc74"]
+events = [SubResource("InputEventKey_rum4d")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_3oc74"]
+device = -1
+keycode = 50
+unicode = 50
+
+[sub_resource type="Shortcut" id="Shortcut_0gp0h"]
+events = [SubResource("InputEventKey_3oc74")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_0gp0h"]
+device = -1
+keycode = 51
+unicode = 51
+
+[sub_resource type="Shortcut" id="Shortcut_g72on"]
+events = [SubResource("InputEventKey_0gp0h")]
+
+[sub_resource type="InputEventKey" id="InputEventKey_g72on"]
+device = -1
+keycode = 52
+unicode = 52
+
+[sub_resource type="Shortcut" id="Shortcut_tttxe"]
+events = [SubResource("InputEventKey_g72on")]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1i8jf"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_svpld"]
@@ -83,6 +115,7 @@ text = "Pedro Ferrari"
 autowrap_mode = 3
 
 [node name="CenterContainer" type="CenterContainer" parent="Menu" unique_id=1019156842]
+clip_contents = true
 layout_mode = 0
 offset_left = 690.0
 offset_top = 29.0
@@ -97,23 +130,29 @@ theme_override_constants/v_separation = 10
 columns = 2
 
 [node name="Button" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=440891838]
+clip_contents = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
+shortcut = SubResource("Shortcut_3oc74")
 text = "10
 "
 
 [node name="Button2" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=614289303]
+clip_contents = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
+shortcut = SubResource("Shortcut_0gp0h")
 text = "20
 "
 
 [node name="Button3" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=2136748284]
+clip_contents = true
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
+shortcut = SubResource("Shortcut_g72on")
 text = "30
 "
 
@@ -121,7 +160,11 @@ text = "30
 layout_mode = 2
 theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
+shortcut = SubResource("Shortcut_tttxe")
 text = "40"
+autowrap_mode = 1
+autowrap_trim_flags = 0
+clip_text = true
 
 [node name="ProgressBarP1" type="ProgressBar" parent="Menu" unique_id=1713319722]
 layout_mode = 0
