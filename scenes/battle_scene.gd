@@ -592,6 +592,246 @@ var questions = [
 	"answer3": "45",
 	"answer4": "18",
 	"right_answer": "27"
+},
+{
+	"question": "Qual é o cardinal do conjunto vazio?",
+	"answer1": "1",
+	"answer2": "0",
+	"answer3": "Infinito",
+	"answer4": "Não existe",
+	"right_answer": "0"
+},
+{
+	"question": "Se A = {x | x é um número primo menor que 10}, qual é o cardinal de A?",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "6",
+	"right_answer": "4"
+},
+{
+	"question": "Em um grupo de 50 pessoas, 30 gostam de maçã e 25 gostam de banana. Se 10 gostam de ambas, quantas não gostam de nenhuma das duas?",
+	"answer1": "5",
+	"answer2": "10",
+	"answer3": "15",
+	"answer4": "0",
+	"right_answer": "5"
+},
+{
+	"question": "Se |A| = 15, |B| = 20 e |A ∪ B| = 30, qual é o valor de |A ∩ B|?",
+	"answer1": "5",
+	"answer2": "10",
+	"answer3": "15",
+	"answer4": "35",
+	"right_answer": "5"
+},
+{
+	"question": "Em uma escola, 40 alunos jogam futebol, 30 jogam basquete e 15 jogam ambos. Quantos alunos jogam apenas basquete?",
+	"answer1": "10",
+	"answer2": "15",
+	"answer3": "30",
+	"answer4": "25",
+	"right_answer": "15"
+},
+{
+	"question": "O conjunto das vogais da palavra 'matemática' tem cardinal:",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "6",
+	"right_answer": "3"
+},
+{
+	"question": "Se 12 pessoas falam francês, 15 falam alemão e 6 falam ambos, quantas pessoas falam pelo menos um dos idiomas?",
+	"answer1": "27",
+	"answer2": "21",
+	"answer3": "18",
+	"answer4": "15",
+	"right_answer": "21"
+},
+{
+	"question": "Uma pesquisa ouviu 100 pessoas: 60 assistem ao canal A, 40 ao B e 20 a nenhum. Quantas assistem aos dois canais?",
+	"answer1": "10",
+	"answer2": "20",
+	"answer3": "30",
+	"answer4": "40",
+	"right_answer": "20"
+},
+{
+	"question": "Quantos elementos tem o conjunto das partes de um conjunto com 3 elementos?",
+	"answer1": "6",
+	"answer2": "8",
+	"answer3": "9",
+	"answer4": "12",
+	"right_answer": "8"
+},
+{
+	"question": "Em uma turma de 30 alunos, 18 estudam inglês, 12 espanhol e 5 não estudam nenhum dos dois. Quantos estudam apenas inglês?",
+	"answer1": "18",
+	"answer2": "13",
+	"answer3": "10",
+	"answer4": "5",
+	"right_answer": "13"
+},
+{
+	"question": "Qual é o cardinal do conjunto dos dias da semana que começam com a letra 'S'?",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "1",
+	"right_answer": "3"
+},
+{
+	"question": "Se |A| = 25, |B| = 15 e |A ∪ B| = 35, qual é o valor de |A ∩ B|?",
+	"answer1": "5",
+	"answer2": "10",
+	"answer3": "15",
+	"answer4": "20",
+	"right_answer": "5"
+},
+{
+	"question": "Qual é o cardinal do conjunto das letras da palavra 'abracadabra'?",
+	"answer1": "11",
+	"answer2": "5",
+	"answer3": "4",
+	"answer4": "6",
+	"right_answer": "5"
+},
+{
+	"question": "De 60 pessoas, 40 gostam de rock, 30 de pop e 10 de nenhum. Quantas gostam de ambos?",
+	"answer1": "10",
+	"answer2": "15",
+	"answer3": "20",
+	"answer4": "30",
+	"right_answer": "20"
+},
+{
+	"question": "Qual é o cardinal do conjunto das partes do conjunto {0, 1}?",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "8",
+	"right_answer": "4"
+},
+{
+	"question": "Qual é o cardinal do conjunto dos números primos menores que 15?",
+	"answer1": "5",
+	"answer2": "6",
+	"answer3": "7",
+	"answer4": "8",
+	"right_answer": "6"
+},
+{
+	"question": "Dos 100 alunos, 50 cursam Matemática, 40 História e 20 cursam ambos. Quantos cursam apenas Matemática?",
+	"answer1": "20",
+	"answer2": "30",
+	"answer3": "40",
+	"answer4": "50",
+	"right_answer": "30"
+},
+{
+	"question": "Se |A ∪ B| = 50, |A| = 30 e |A ∩ B| = 10, qual é o valor de |B|?",
+	"answer1": "20",
+	"answer2": "30",
+	"answer3": "40",
+	"answer4": "50",
+	"right_answer": "30"
+},
+{
+	"question": "Se A = {1, 2, 3} e B = {2, 3, 4}, qual é o conjunto A - B?",
+	"answer1": "{1}",
+	"answer2": "{4}",
+	"answer3": "{1, 4}",
+	"answer4": "{2, 3}",
+	"right_answer": "{1}"
+},
+{
+	"question": "Se 30 tocam violão, 20 tocam piano e 5 tocam ambos, quantos tocam pelo menos um desses instrumentos?",
+	"answer1": "45",
+	"answer2": "50",
+	"answer3": "55",
+	"answer4": "40",
+	"right_answer": "45"
+},
+{
+	"question": "Se um conjunto possui 5 elementos, quantos subconjuntos ele tem?",
+	"answer1": "10",
+	"answer2": "16",
+	"answer3": "25",
+	"answer4": "32",
+	"right_answer": "32"
+},
+{
+	"question": "Qual é o cardinal do conjunto dos meses do ano que possuem exatamente 31 dias?",
+	"answer1": "5",
+	"answer2": "6",
+	"answer3": "7",
+	"answer4": "8",
+	"right_answer": "7"
+},
+{
+	"question": "Qual é a interseção entre o conjunto dos números pares e o conjunto dos números ímpares?",
+	"answer1": "{0}",
+	"answer2": "{}",
+	"answer3": "{1, 2}",
+	"answer4": "Infinito",
+	"right_answer": "{}"
+},
+{
+	"question": "Num grupo de 80 pessoas, 60 bebem café e 40 bebem chá. Se todos bebem pelo menos um, quantos bebem ambos?",
+	"answer1": "10",
+	"answer2": "20",
+	"answer3": "30",
+	"answer4": "40",
+	"right_answer": "20"
+},
+{
+	"question": "Se |A ∪ B| = |A| + |B|, o que podemos afirmar sobre A e B?",
+	"answer1": "São iguais",
+	"answer2": "São vazios",
+	"answer3": "Interseção é vazia",
+	"answer4": "São infinitos",
+	"right_answer": "Interseção é vazia"
+},
+{
+	"question": "Qual é o cardinal do conjunto A = {x ∈ Z | 0 < x < 5}?",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "6",
+	"right_answer": "4"
+},
+{
+	"question": "De 35 pessoas, 20 leram o livro A, 15 leram o livro B e 8 não leram nenhum. Quantas leram ambos?",
+	"answer1": "5",
+	"answer2": "8",
+	"answer3": "10",
+	"answer4": "12",
+	"right_answer": "8"
+},
+{
+	"question": "Qual é o cardinal do conjunto das vogais presentes na palavra 'psicologia'?",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "6",
+	"right_answer": "3"
+},
+{
+	"question": "Em um grupo, 10 pessoas gostam apenas de gatos, 15 apenas de cães e 5 de ambos. Quantas pessoas há no grupo?",
+	"answer1": "20",
+	"answer2": "25",
+	"answer3": "30",
+	"answer4": "35",
+	"right_answer": "30"
+},
+{
+	"question": "Se A = {x | x é divisor positivo de 6} e B = {x | x é divisor positivo de 4}, quantos elementos tem A ∪ B?",
+	"answer1": "4",
+	"answer2": "5",
+	"answer3": "6",
+	"answer4": "7",
+	"right_answer": "5"
 }
 ]
 
