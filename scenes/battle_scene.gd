@@ -25,25 +25,91 @@ var pokemon2_start_pos: Vector2
 
 var question_index: int
 var answers_index := [1,2,3,4]
+var answer_button_size := Vector2.ZERO
 
 # Ajusta o tamanho da fonte e do botão para caber no GridContainer
-func fit_button_text_to_container(button: Button, max_width: int, max_height: int, min_font_size := 12, max_font_size := 36) -> void:
-	var font: Font = button.get_theme_font("font")
-	var text: String = button.text
+func fit_button_text_to_container(button: Button, max_width: float, max_height: float, min_font_size := 12, max_font_size := 36) -> void:
+	var fixed_size = answer_button_size
+	if fixed_size == Vector2.ZERO:
+		fixed_size = Vector2(max_width, max_height)
+	
+	var buttons: Array[Button] = []
+	for child in button.get_parent().get_children():
+		if child is Button:
+			buttons.append(child)
+	
 	var font_size := max_font_size
-	var stylebox = button.get_theme_stylebox("normal")
-	var padding = 0
-	if stylebox:
-		padding = stylebox.get_margin(0) + stylebox.get_margin(2) # 0=left, 2=right
-	var available_width = max_width - padding
-	var text_size = Vector2()
-	while font_size >= min_font_size:
-		text_size = font.get_string_size(text, HORIZONTAL_ALIGNMENT_CENTER, -1, font_size)
-		if text_size.x <= available_width and text_size.y <= max_height:
+	while font_size > min_font_size:
+		var all_answers_fit := true
+		for answer_button in buttons:
+			var font: Font = answer_button.get_theme_font("font")
+			if font == null:
+				continue
+			
+			var answer_text := answer_button.text
+			if answer_text.is_empty() and answer_button.has_meta("answer_text"):
+				answer_text = str(answer_button.get_meta("answer_text"))
+			
+			var stylebox = answer_button.get_theme_stylebox("normal")
+			var horizontal_padding := 0.0
+			var vertical_padding := 0.0
+			if stylebox:
+				horizontal_padding = stylebox.get_margin(SIDE_LEFT) + stylebox.get_margin(SIDE_RIGHT)
+				vertical_padding = stylebox.get_margin(SIDE_TOP) + stylebox.get_margin(SIDE_BOTTOM)
+			
+			var available_width = max(1.0, fixed_size.x - horizontal_padding)
+			var available_height = max(1.0, fixed_size.y - vertical_padding)
+			var text_size = font.get_multiline_string_size(answer_text, HORIZONTAL_ALIGNMENT_CENTER, available_width, font_size)
+			
+			if text_size.x > available_width or text_size.y > available_height:
+				all_answers_fit = false
+				break
+		
+		if all_answers_fit:
 			break
 		font_size -= 1
-	button.add_theme_font_size_override("font_size", font_size)
-	button.custom_minimum_size = Vector2(text_size.x + padding, text_size.y + 8)
+	
+	for answer_button in buttons:
+		var answer_text := answer_button.text
+		if answer_text.is_empty() and answer_button.has_meta("answer_text"):
+			answer_text = str(answer_button.get_meta("answer_text"))
+		
+		answer_button.set_meta("answer_text", answer_text)
+		answer_button.text = ""
+		answer_button.custom_minimum_size = fixed_size
+		answer_button.size = fixed_size
+		
+		var stylebox = answer_button.get_theme_stylebox("normal")
+		var left_padding := 0.0
+		var top_padding := 0.0
+		var right_padding := 0.0
+		var bottom_padding := 0.0
+		if stylebox:
+			left_padding = stylebox.get_margin(SIDE_LEFT)
+			top_padding = stylebox.get_margin(SIDE_TOP)
+			right_padding = stylebox.get_margin(SIDE_RIGHT)
+			bottom_padding = stylebox.get_margin(SIDE_BOTTOM)
+		
+		var answer_label = answer_button.get_node_or_null("AnswerLabel") as Label
+		if answer_label == null:
+			answer_label = Label.new()
+			answer_label.name = "AnswerLabel"
+			answer_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			answer_label.set_anchors_preset(Control.PRESET_FULL_RECT)
+			answer_button.add_child(answer_label)
+		
+		answer_label.offset_left = left_padding
+		answer_label.offset_top = top_padding
+		answer_label.offset_right = -right_padding
+		answer_label.offset_bottom = -bottom_padding
+		answer_label.text = answer_text
+		answer_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+		answer_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+		answer_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		answer_label.clip_text = true
+		answer_label.add_theme_font_override("font", answer_button.get_theme_font("font"))
+		answer_label.add_theme_font_size_override("font_size", font_size)
+		answer_label.add_theme_color_override("font_color", answer_button.get_theme_color("font_color"))
 
 var pokemons = ["riolu", "ralts", "axew", "beelsprout", "vulpix", "sandile", "ponita", "pikachu", "exeggute", "eevee"]
 
@@ -185,14 +251,6 @@ var questions = [
 	"right_answer": "{1,2,3,6}"
 },
 {
-	"question": "Se A = {1,2,3}, B = {2,3,4}, |A ∩ B| é:",
-	"answer1": "1",
-	"answer2": "2",
-	"answer3": "3",
-	"answer4": "4",
-	"right_answer": "2"
-},
-{
 	"question": "O conjunto dos números naturais menores que 5 é:",
 	"answer1": "{1,2,3,4,5}",
 	"answer2": "{0,1,2,3,4}",
@@ -296,14 +354,6 @@ var questions = [
 	"right_answer": "3"
 },
 {
-	"question": "Se A = {a, b, c}, quantos subconjuntos tem A?",
-	"answer1": "6",
-	"answer2": "8",
-	"answer3": "9",
-	"answer4": "7",
-	"right_answer": "8"
-},
-{
 	"question": "O conjunto dos divisores de 10 é:",
 	"answer1": "{1, 2, 5, 10}",
 	"answer2": "{2, 5, 10}",
@@ -376,14 +426,6 @@ var questions = [
 	"right_answer": "4"
 },
 {
-	"question": "Se A = {1, 3, 5}, B = {2, 4, 6}, A ∪ B é:",
-	"answer1": "{1, 2, 3, 4, 5, 6}",
-	"answer2": "{1, 3, 5, 2, 4, 6}",
-	"answer3": "{1, 2, 3, 4, 5}",
-	"answer4": "{2, 4, 6}",
-	"right_answer": "{1, 2, 3, 4, 5, 6}"
-},
-{
 	"question": "O conjunto das letras de 'pato' é:",
 	"answer1": "{p, a, t, o}",
 	"answer2": "{p, t, o}",
@@ -398,14 +440,6 @@ var questions = [
 	"answer3": "{3, 9}",
 	"answer4": "{1, 2, 3, 9}",
 	"right_answer": "{1, 3, 9}"
-},
-{
-	"question": "O conjunto das letras de 'mala' tem cardinal:",
-	"answer1": "2",
-	"answer2": "3",
-	"answer3": "4",
-	"answer4": "5",
-	"right_answer": "3"
 },
 {
 	"question": "Se A = {2, 4, 6, 8}, quantos subconjuntos tem A?",
@@ -478,6 +512,86 @@ var questions = [
 	"answer3": "{7}",
 	"answer4": "{1, 2, 3, 7}",
 	"right_answer": "{1, 7}"
+},
+{
+	"question": "Em uma turma, 18 gostam de A, 12 de B e 5 de ambos. Quantos gostam de A ou B?",
+	"answer1": "25",
+	"answer2": "30",
+	"answer3": "35",
+	"answer4": "20",
+	"right_answer": "25"
+},
+{
+	"question": "Dos 40 alunos, 22 gostam de futebol, 15 de vôlei e 8 de ambos. Quantos não gostam de nenhum?",
+	"answer1": "11",
+	"answer2": "8",
+	"answer3": "5",
+	"answer4": "19",
+	"right_answer": "11"
+},
+{
+	"question": "Se |A|=20, |B|=14 e |A ∪ B|=28, quanto vale |A ∩ B|?",
+	"answer1": "6",
+	"answer2": "8",
+	"answer3": "10",
+	"answer4": "14",
+	"right_answer": "6"
+},
+{
+	"question": "Em uma pesquisa, 30 leem jornal, 25 leem revista e 12 leem ambos. Quantos leem só jornal?",
+	"answer1": "18",
+	"answer2": "13",
+	"answer3": "43",
+	"answer4": "12",
+	"right_answer": "18"
+},
+{
+	"question": "Em um grupo, 16 falam inglês, 10 espanhol e 4 ambos. Quantos falam só espanhol?",
+	"answer1": "6",
+	"answer2": "10",
+	"answer3": "14",
+	"answer4": "20",
+	"right_answer": "6"
+},
+{
+	"question": "Se 9 estão só em A, 7 só em B e 3 em A ∩ B, quantos estão em A ∪ B?",
+	"answer1": "19",
+	"answer2": "16",
+	"answer3": "12",
+	"answer4": "22",
+	"right_answer": "19"
+},
+{
+	"question": "Numa sala com 35 alunos, 20 gostam de Matemática e 18 de Física. Se 8 gostam de ambas, quantos gostam de pelo menos uma?",
+	"answer1": "30",
+	"answer2": "38",
+	"answer3": "27",
+	"answer4": "10",
+	"right_answer": "30"
+},
+{
+	"question": "Se |A ∪ B|=45, |A|=28 e |A ∩ B|=10, quanto vale |B|?",
+	"answer1": "27",
+	"answer2": "17",
+	"answer3": "35",
+	"answer4": "18",
+	"right_answer": "27"
+},
+{
+	"question": "Em uma turma, 14 gostam só de xadrez, 9 só de dama e 6 dos dois. Quantos gostam de xadrez?",
+	"answer1": "20",
+	"answer2": "14",
+	"answer3": "23",
+	"answer4": "29",
+	"right_answer": "20"
+},
+{
+	"question": "De 50 pessoas, 24 usam app A, 21 usam app B e 9 usam ambos. Quantas usam exatamente um app?",
+	"answer1": "27",
+	"answer2": "36",
+	"answer3": "45",
+	"answer4": "18",
+	"right_answer": "27"
 }
 ]
 
@@ -501,12 +615,39 @@ var positions = [
 
 func _ready() -> void:
 	MusicManager.stop_music()
+	calculate_answer_button_size()
 	load_question()
 	update_progress_bar()
 	load_pokemons()
 	
 	var my_music = preload("res://audios/Pokemon Battle music.wav")
 	MusicManager.play_music(my_music, 0.0)
+
+func calculate_answer_button_size() -> void:
+	var grid := button.get_parent() as GridContainer
+	if grid == null:
+		return
+	
+	var container := grid.get_parent() as Control
+	if container == null:
+		return
+	
+	var columns = max(1, grid.columns)
+	var button_count := 0
+	for child in grid.get_children():
+		if child is Button:
+			button_count += 1
+	
+	var rows = max(1, ceili(float(button_count) / columns))
+	var h_separation = grid.get_theme_constant("h_separation")
+	var v_separation = grid.get_theme_constant("v_separation")
+	var available_width = container.size.x - (h_separation * (columns - 1))
+	var available_height = container.size.y - (v_separation * (rows - 1))
+	
+	answer_button_size = Vector2(
+		max(1.0, available_width / columns),
+		max(1.0, available_height / rows)
+	)
 
 func load_pokemons():
 	pokemon1 = pokemon_scene.instantiate()
@@ -549,12 +690,13 @@ func load_question():
 
 	# Obter o tamanho máximo do botão a partir do GridContainer
 	var grid = button.get_parent()
-	var max_width = grid.size.x / grid.columns - grid.get_theme_constant("h_separation")
-	var max_height = grid.size.y / 2 - grid.get_theme_constant("v_separation")
+	var max_width = grid.size.x / grid.columns
+	var max_height = grid.size.y / 2
 
 	for i in range(4):
 		buttons[i].text = answers[i]
-		fit_button_text_to_container(buttons[i], max_width, max_height)
+	
+	fit_button_text_to_container(button, max_width, max_height)
 
 func on_player_answered(button_text:String):
 	set_buttons_disabled(true)
@@ -659,16 +801,16 @@ func set_buttons_disabled(disabled: bool):
 	button_4.disabled = disabled
 
 func _on_button_pressed() -> void:
-	on_player_answered($Menu/CenterContainer/GridContainer/Button.text)
+	on_player_answered(str($Menu/CenterContainer/GridContainer/Button.get_meta("answer_text")))
 
 
 func _on_button_2_pressed() -> void:
-	on_player_answered($Menu/CenterContainer/GridContainer/Button2.text)
+	on_player_answered(str($Menu/CenterContainer/GridContainer/Button2.get_meta("answer_text")))
 
 
 func _on_button_3_pressed() -> void:
-	on_player_answered($Menu/CenterContainer/GridContainer/Button3.text)
+	on_player_answered(str($Menu/CenterContainer/GridContainer/Button3.get_meta("answer_text")))
 
 
 func _on_button_4_pressed() -> void:
-	on_player_answered($Menu/CenterContainer/GridContainer/Button4.text)
+	on_player_answered(str($Menu/CenterContainer/GridContainer/Button4.get_meta("answer_text")))

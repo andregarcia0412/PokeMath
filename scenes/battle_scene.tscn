@@ -137,6 +137,8 @@ theme_override_font_sizes/font_size = 36
 shortcut = SubResource("Shortcut_3oc74")
 text = "10
 "
+autowrap_trim_flags = 0
+clip_text = true
 
 [node name="Button2" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=614289303]
 clip_contents = true
@@ -146,6 +148,8 @@ theme_override_font_sizes/font_size = 36
 shortcut = SubResource("Shortcut_0gp0h")
 text = "20
 "
+autowrap_trim_flags = 0
+clip_text = true
 
 [node name="Button3" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=2136748284]
 clip_contents = true
@@ -155,6 +159,8 @@ theme_override_font_sizes/font_size = 36
 shortcut = SubResource("Shortcut_g72on")
 text = "30
 "
+autowrap_trim_flags = 0
+clip_text = true
 
 [node name="Button4" type="Button" parent="Menu/CenterContainer/GridContainer" unique_id=1957025468]
 layout_mode = 2
@@ -162,7 +168,6 @@ theme_override_fonts/font = ExtResource("5_svpld")
 theme_override_font_sizes/font_size = 36
 shortcut = SubResource("Shortcut_tttxe")
 text = "40"
-autowrap_mode = 1
 autowrap_trim_flags = 0
 clip_text = true
 
