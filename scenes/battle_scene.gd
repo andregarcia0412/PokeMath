@@ -311,7 +311,7 @@ var questions = [
 	"answer2": "4",
 	"answer3": "5",
 	"answer4": "2",
-	"right_answer": "4"
+	"right_answer": "3"
 },
 {
 	"question": "Se A = {2, 4, 6} e B = {4, 6, 8}, A ∩ B é:",
@@ -383,7 +383,7 @@ var questions = [
 	"answer2": "3",
 	"answer3": "4",
 	"answer4": "5",
-	"right_answer": "2"
+	"right_answer": "3"
 },
 {
 	"question": "Se A = {1, 2, 3, 4}, quantos subconjuntos tem A?",
@@ -832,6 +832,406 @@ var questions = [
 	"answer3": "6",
 	"answer4": "7",
 	"right_answer": "5"
+},
+{
+	"question": "Qual é o cardinal do conjunto das letras da palavra 'estudante'?",
+	"answer1": "7",
+	"answer2": "8",
+	"answer3": "9",
+	"answer4": "6",
+	"right_answer": "7"
+},
+{
+	"question": "Qual é o cardinal do conjunto das letras da palavra 'professor'?",
+	"answer1": "6",
+	"answer2": "7",
+	"answer3": "8",
+	"answer4": "9",
+	"right_answer": "6"
+},
+{
+	"question": "Qual é o cardinal do conjunto das letras da palavra 'escola'?",
+	"answer1": "4",
+	"answer2": "5",
+	"answer3": "6",
+	"answer4": "7",
+	"right_answer": "6"
+},
+{
+	"question": "Qual é o cardinal do conjunto das letras da palavra 'algoritmo'?",
+	"answer1": "7",
+	"answer2": "8",
+	"answer3": "9",
+	"answer4": "10",
+	"right_answer": "8"
+},
+{
+	"question": "Qual é o cardinal do conjunto dos divisores positivos de 20?",
+	"answer1": "4",
+	"answer2": "5",
+	"answer3": "6",
+	"answer4": "7",
+	"right_answer": "6"
+},
+{
+	"question": "Qual é o cardinal do conjunto dos divisores positivos de 18?",
+	"answer1": "4",
+	"answer2": "5",
+	"answer3": "6",
+	"answer4": "7",
+	"right_answer": "6"
+},
+{
+	"question": "O conjunto dos múltiplos positivos de 6 menores que 30 tem cardinal:",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "6",
+	"right_answer": "4"
+},
+{
+	"question": "O conjunto dos múltiplos positivos de 7 menores que 40 tem cardinal:",
+	"answer1": "4",
+	"answer2": "5",
+	"answer3": "6",
+	"answer4": "7",
+	"right_answer": "5"
+},
+{
+	"question": "O conjunto dos números primos entre 10 e 20 é:",
+	"answer1": "{11, 13, 17, 19}",
+	"answer2": "{11, 15, 17, 19}",
+	"answer3": "{11, 13, 17}",
+	"answer4": "{13, 17, 19}",
+	"right_answer": "{11, 13, 17, 19}"
+},
+{
+	"question": "O conjunto dos números primos menores que 10 é:",
+	"answer1": "{1, 2, 3, 5, 7}",
+	"answer2": "{2, 3, 5, 7}",
+	"answer3": "{3, 5, 7, 9}",
+	"answer4": "{2, 4, 6, 8}",
+	"right_answer": "{2, 3, 5, 7}"
+},
+{
+	"question": "Qual é o conjunto dos números ímpares entre 10 e 20?",
+	"answer1": "{11, 13, 15, 17, 19}",
+	"answer2": "{11, 13, 17, 19}",
+	"answer3": "{11, 15, 19}",
+	"answer4": "{13, 15, 17}",
+	"right_answer": "{11, 13, 15, 17, 19}"
+},
+{
+	"question": "O conjunto dos números pares entre 11 e 19 tem cardinal:",
+	"answer1": "3",
+	"answer2": "4",
+	"answer3": "5",
+	"answer4": "6",
+	"right_answer": "4"
+},
+{
+	"question": "O conjunto dos quadrados perfeitos menores que 30 (incluindo 0) é:",
+	"answer1": "{0, 1, 4, 9, 16, 25}",
+	"answer2": "{1, 4, 9, 16, 25}",
+	"answer3": "{0, 2, 4, 8, 16}",
+	"answer4": "{1, 2, 3, 4, 5}",
+	"right_answer": "{0, 1, 4, 9, 16, 25}"
+},
+{
+	"question": "O conjunto dos cubos perfeitos menores que 30 (incluindo 0) tem cardinal:",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "4"
+},
+{
+	"question": "Se um conjunto A possui 6 elementos, quantos subconjuntos ele tem?",
+	"answer1": "32",
+	"answer2": "64",
+	"answer3": "128",
+	"answer4": "36",
+	"right_answer": "64"
+},
+{
+	"question": "Se um conjunto B possui 7 elementos, quantos subconjuntos ele tem?",
+	"answer1": "64",
+	"answer2": "128",
+	"answer3": "256",
+	"answer4": "49",
+	"right_answer": "128"
+},
+{
+	"question": "Quantos subconjuntos possui o conjunto {a, b, c, d, e}?",
+	"answer1": "16",
+	"answer2": "25",
+	"answer3": "32",
+	"answer4": "64",
+	"right_answer": "32"
+},
+{
+	"question": "Qual é o cardinal do conjunto das partes do conjunto vazio?",
+	"answer1": "0",
+	"answer2": "1",
+	"answer3": "2",
+	"answer4": "Infinito",
+	"right_answer": "1"
+},
+{
+	"question": "Quantos subconjuntos possui o conjunto {x}?",
+	"answer1": "0",
+	"answer2": "1",
+	"answer3": "2",
+	"answer4": "3",
+	"right_answer": "2"
+},
+{
+	"question": "Se A={1, 2, 3} e B={2, 3, 4, 5}, qual é o conjunto A - B?",
+	"answer1": "{1, 4, 5}",
+	"answer2": "{4, 5}",
+	"answer3": "{2, 3}",
+	"answer4": "{1}",
+	"right_answer": "{1}"
+},
+{
+	"question": "Se A={a, b, c} e B={c, d, e}, qual é o conjunto B - A?",
+	"answer1": "{a, b}",
+	"answer2": "{d, e}",
+	"answer3": "{a, b, d, e}",
+	"answer4": "{c}",
+	"right_answer": "{d, e}"
+},
+{
+	"question": "Se |A|=10, |B|=12 e |A ∩ B|=3, qual é o valor de |A ∪ B|?",
+	"answer1": "19",
+	"answer2": "22",
+	"answer3": "25",
+	"answer4": "15",
+	"right_answer": "19"
+},
+{
+	"question": "Se |A ∪ B|=40, |A|=25 e |B|=20, qual é o valor de |A ∩ B|?",
+	"answer1": "5",
+	"answer2": "10",
+	"answer3": "15",
+	"answer4": "20",
+	"right_answer": "5"
+},
+{
+	"question": "Se |A|=15, |B|=15 e |A ∩ B|=15, qual é o valor de |A ∪ B|?",
+	"answer1": "15",
+	"answer2": "30",
+	"answer3": "0",
+	"answer4": "45",
+	"right_answer": "15"
+},
+{
+	"question": "Se A ⊂ B, |A|=5 e |B|=8, qual é o valor de |A ∩ B|?",
+	"answer1": "3",
+	"answer2": "5",
+	"answer3": "8",
+	"answer4": "13",
+	"right_answer": "5"
+},
+{
+	"question": "Se A ⊂ B, |A|=5 e |B|=8, qual é o valor de |A ∪ B|?",
+	"answer1": "3",
+	"answer2": "5",
+	"answer3": "8",
+	"answer4": "13",
+	"right_answer": "8"
+},
+{
+	"question": "Se A e B são conjuntos disjuntos, |A|=7 e |B|=4, qual é o valor de |A ∩ B|?",
+	"answer1": "0",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "11",
+	"right_answer": "0"
+},
+{
+	"question": "Se A e B são conjuntos disjuntos, |A|=7 e |B|=4, qual é o valor de |A ∪ B|?",
+	"answer1": "3",
+	"answer2": "7",
+	"answer3": "11",
+	"answer4": "28",
+	"right_answer": "11"
+},
+{
+	"question": "Se |A - B|=5, |B - A|=6 e |A ∩ B|=2, qual é o valor de |A ∪ B|?",
+	"answer1": "11",
+	"answer2": "13",
+	"answer3": "15",
+	"answer4": "9",
+	"right_answer": "13"
+},
+{
+	"question": "Em um grupo de 100 pessoas, 60 gostam de A, 50 de B e 20 de ambos. Quantas não gostam de nenhum?",
+	"answer1": "10",
+	"answer2": "20",
+	"answer3": "30",
+	"answer4": "40",
+	"right_answer": "10"
+},
+{
+	"question": "De 80 pessoas, 40 leem X, 30 leem Y e 15 não leem nenhum. Quantas leem ambos?",
+	"answer1": "5",
+	"answer2": "10",
+	"answer3": "15",
+	"answer4": "20",
+	"right_answer": "5"
+},
+{
+	"question": "Num estacionamento com 50 carros, 30 têm ar condicionado, 20 têm direção hidráulica e 10 têm ambos. Quantos têm apenas ar condicionado?",
+	"answer1": "10",
+	"answer2": "20",
+	"answer3": "30",
+	"answer4": "40",
+	"right_answer": "20"
+},
+{
+	"question": "Numa sala de 60 alunos, 45 estudam Matemática e 30 estudam Física. Se todos estudam pelo menos um, quantos estudam ambos?",
+	"answer1": "10",
+	"answer2": "15",
+	"answer3": "20",
+	"answer4": "25",
+	"right_answer": "15"
+},
+{
+	"question": "De 120 clientes, 80 compram pão, 60 compram leite e 20 não compram nenhum dos dois. Quantos compram ambos?",
+	"answer1": "20",
+	"answer2": "30",
+	"answer3": "40",
+	"answer4": "50",
+	"right_answer": "40"
+},
+{
+	"question": "Um grupo de 40 turistas: 20 falam inglês, 15 espanhol e 10 ambos. Quantos não falam nenhum desses idiomas?",
+	"answer1": "10",
+	"answer2": "15",
+	"answer3": "20",
+	"answer4": "25",
+	"right_answer": "15"
+},
+{
+	"question": "Em um condomínio de 70 casas, 40 têm cachorro, 30 têm gato e 15 têm ambos. Quantas casas têm apenas gato?",
+	"answer1": "10",
+	"answer2": "15",
+	"answer3": "20",
+	"answer4": "25",
+	"right_answer": "15"
+},
+{
+	"question": "Numa festa com 50 pessoas, 25 bebem refrigerante, 20 bebem suco e 10 bebem ambos. Quantas pessoas bebem apenas refrigerante?",
+	"answer1": "10",
+	"answer2": "15",
+	"answer3": "20",
+	"answer4": "25",
+	"right_answer": "15"
+},
+{
+	"question": "Numa classe de 30 alunos, 20 jogam xadrez, 15 jogam damas e 5 não jogam nenhum. Quantos jogam ambos?",
+	"answer1": "5",
+	"answer2": "10",
+	"answer3": "15",
+	"answer4": "20",
+	"right_answer": "10"
+},
+{
+	"question": "De 100 atletas, 60 fazem natação e 50 fazem corrida. Se 20 fazem apenas corrida, quantos fazem natação e corrida?",
+	"answer1": "20",
+	"answer2": "30",
+	"answer3": "40",
+	"answer4": "50",
+	"right_answer": "30"
+},
+{
+	"question": "Se |A|=10 e |A - B|=4, qual é o valor de |A ∩ B|?",
+	"answer1": "4",
+	"answer2": "6",
+	"answer3": "10",
+	"answer4": "14",
+	"right_answer": "6"
+},
+{
+	"question": "Qual é a união de {1, 2, 3} com o conjunto vazio?",
+	"answer1": "{}",
+	"answer2": "{0}",
+	"answer3": "{1, 2, 3}",
+	"answer4": "{1, 2, 3, 0}",
+	"right_answer": "{1, 2, 3}"
+},
+{
+	"question": "Qual é a interseção de {a, b, c} com o conjunto vazio?",
+	"answer1": "{a, b, c}",
+	"answer2": "{}",
+	"answer3": "{0}",
+	"answer4": "{a}",
+	"right_answer": "{}"
+},
+{
+	"question": "O conjunto A tem 4 elementos e B tem 5. Qual o número máximo possível de elementos de A ∪ B?",
+	"answer1": "4",
+	"answer2": "5",
+	"answer3": "9",
+	"answer4": "20",
+	"right_answer": "9"
+},
+{
+	"question": "O conjunto A tem 4 elementos e B tem 5. Qual o número mínimo possível de elementos de A ∪ B?",
+	"answer1": "4",
+	"answer2": "5",
+	"answer3": "9",
+	"answer4": "0",
+	"right_answer": "5"
+},
+{
+	"question": "Se A = {x | x é um dígito do número 2024}, qual o cardinal de A?",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "3"
+},
+{
+	"question": "Qual o cardinal do conjunto das vogais da palavra 'programador'?",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "5",
+	"right_answer": "2"
+},
+{
+	"question": "Se A = {1, 2} e B = {3, 4}, qual o cardinal de A ∪ B?",
+	"answer1": "2",
+	"answer2": "3",
+	"answer3": "4",
+	"answer4": "0",
+	"right_answer": "4"
+},
+{
+	"question": "Qual é o conjunto complementar de A em relação a B, sendo A = {1, 2} e B = {1, 2, 3, 4}?",
+	"answer1": "{1, 2}",
+	"answer2": "{3, 4}",
+	"answer3": "{1, 2, 3, 4}",
+	"answer4": "{}",
+	"right_answer": "{3, 4}"
+},
+{
+	"question": "Se 15 alunos gostam apenas de Matemática, 10 apenas de Física e 5 de ambos, quantos alunos há no total considerando esses dois grupos?",
+	"answer1": "20",
+	"answer2": "25",
+	"answer3": "30",
+	"answer4": "35",
+	"right_answer": "30"
+},
+{
+	"question": "Qual é a diferença simétrica entre A = {1, 2, 3} e B = {3, 4, 5} (elementos que estão em apenas um dos conjuntos)?",
+	"answer1": "{3}",
+	"answer2": "{1, 2, 4, 5}",
+	"answer3": "{1, 2, 3, 4, 5}",
+	"answer4": "{1, 2, 5}",
+	"right_answer": "{1, 2, 4, 5}"
 }
 ]
 
