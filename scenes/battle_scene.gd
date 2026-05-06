@@ -1388,7 +1388,7 @@ func on_player_answered(button_text:String):
 	
 	randomize()
 	var rng := randi_range(1, 4)
-	if rng != 3:
+	if rng != 3 && !player_correct:
 		await get_tree().create_timer(1.0).timeout
 		await pokemon2_attack()
 		update_progress_bar()
